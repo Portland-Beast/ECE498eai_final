@@ -126,3 +126,5 @@ Tested against a fake grid simulator with Siyuan's `navgen` code: replaying the 
 reproduces all 16,384 recorded poses exactly, scores 100%, and every final distance matches the
 recorded `goal_dist_at_end` exactly. The prompt matches training token-for-token. Not yet run against
 real AI2-THOR or the real model; step 1 of the run order is that check.
+
+For Austin’s three retrained adapters, see the [Task 5 closed-loop handoff](task5/README.md).
